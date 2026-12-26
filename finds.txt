@@ -1,1 +1,9 @@
-run: 2026-12-26T00:00:00+01:00
+run: 2026-12-26T20:58:42+01:00
+MINT | Cats ID | Base | 74 pixel cats, free mint live, 1 per wallet, 52 of 74 minted | free | unknown | https://opensea.io/collection/cats-id | https://x.com/jenggot911/status/2136736112945348889 | 2026-12-26T08:09:22Z
+MINT | Broke N Boujee | Robinhood Chain | 5,656 NFTs; GTD, FCFS and public are all free; mint December 29 | free | December 29 | unknown | https://x.com/Palelantern446/status/2136834026438561884 | 2026-12-26T14:38:27Z
+MINT | Dotgent | Ethereum | 5,000 pixel ghosts; holder freemint open now; public mint free for everyone, 1 per wallet | free | public mint opens Dec 30, 11:59 UTC | https://opensea.io/collection/dotgent-704916560 | https://x.com/dotgentnft/status/2136792638049108186 | 2026-12-26T11:53:59Z
+MINT | Eggs by Slava Rybin | Ethereum | 777 eggs, 1 per wallet; allowlist free mint live, public free stage later | free | unknown | https://opensea.io/collection/eggs-by-slava-rybin | https://x.com/Cryptoh89269075/status/2136872500495868228 | 2026-12-26T17:11:19Z
+MINT | Thalvorix | Solana | NFT with an AI agent inside, 2,222 supply, minted by an agent | free | unknown | https://thalvorix.xyz | https://x.com/Thalvorix_Qilin/status/2136884944534392996 | 2026-12-26T18:00:46Z
+MINT | Squbit | Ink | 555 quantum squids opened by AI puzzles | free | unknown | unknown | https://x.com/Squbitink/status/2136872341414306006 | 2026-12-26T17:10:42Z
+MINT | Sherwood Colony | Robinhood Chain | 3,333 1/1 NFTs; holder mint live, allowlist Dec 27, public Dec 30 | $0, gas covered by the project | unknown | https://colony.rebelants.io/sherwood/ | https://x.com/1st_knight/status/2136835822385234214 | 2026-12-26T14:45:35Z
+MINT | Bonkiez | Ink | 3,333 supply; allowlist stages free; public sale 0.0014 ETH | 0.0014 ETH public | unknown | http://opensea.io/collection/bonkiezink/overview | https://x.com/ibraweb3/status/2136873422814638158 | 2026-12-26T17:14:59Z
